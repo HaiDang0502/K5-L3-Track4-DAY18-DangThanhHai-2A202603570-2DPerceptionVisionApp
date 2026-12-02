@@ -28,7 +28,7 @@ Quy ước cử chỉ: 1 là ngón trỏ, 2 là trỏ + giữa, 3 là trỏ + gi
 | val | s3 | 100% | 68 | 15 | 11, cộng 2 ảnh chưa gán được |
 | test | s4 | 100% | 63 | 27 | 6 |
 
-Thời gian rà nhãn: *(điền số phút thực tế)*.
+Thời gian rà nhãn: khoảng 20 phút cho cả test và val.
 
 **Chia dữ liệu theo bối cảnh, không chia theo ảnh** (bảng chia trong [docs/data-split.txt](docs/data-split.txt)): train là s0–s2 (270 ảnh), val là s3 (83 ảnh), test là s4 (90 ảnh). Mọi frame của một video và mọi video của một bối cảnh nằm chung một tập. Vì vậy test là một chỗ quay hoàn toàn mới với model, và không có frame gần giống nhau nào bị rò sang tập khác.
 
