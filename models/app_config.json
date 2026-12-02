@@ -1,0 +1,9 @@
+{
+  "count_method": "cls",
+  "chosen_on": "val (83 ảnh)",
+  "val_count_accuracy": {
+    "cls": 0.795,
+    "pose+rule conf=0.05": 0.53,
+    "baseline mediapipe+rule min_det=0.1": 0.819
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "min_detection_confidence": 0.1,
+  "model_complexity": 1
+}

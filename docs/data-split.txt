@@ -1,0 +1,5 @@
+tap    anh   n0  n1  n2  n3  n4  n5   review(ok/fixed/unreviewed)
+train  270  48  44  44  45  42  47   0/0/270
+val     83  16  16   9  13  14  15   68/15/0
+test    90  16  16  14  15  15  14   63/27/0
+bo (drop): 17

@@ -1,0 +1,55 @@
+# Đo một lần trên TEST: 90 ảnh, model final.pt, imgsz=320
+Kết quả test: Accuracy đếm ngón = 0.844 (phương án của app đã chốt trên val: cls)
+  YOLO classification fine-tune: Accuracy đếm ngón = 0.844
+  YOLO pose fine-tune + luật đếm (conf=0.05): Accuracy đếm ngón = 0.422
+Kết quả test: pose mAP50 = 0.937, pose mAP50-95 = 0.492, box mAP50 = 0.976
+Baseline zero-shot MediaPipe Hands (min_detection_confidence=0.1): Accuracy đếm ngón = 0.767
+Trần của luật đếm (dùng nhãn 21 điểm đã rà tay): Accuracy = 0.778
+Luật đếm: {"t_finger": 1.06, "t_thumb": 0.92, "fit_on": "train, 239 ảnh có đủ 21 điểm", "train_acc": 0.908}
+Số ảnh YOLO không thấy tay: 0; MediaPipe không thấy tay: 5
+
+Ma trận nhầm lẫn phương án app (cls):
+that\doan   0   1   2   3   4   5   -
+         0  16   0   0   0   0   0   0
+         1   0  16   0   0   0   0   0
+         2   0   2   9   3   0   0   0
+         3   0   0   0   7   8   0   0
+         4   0   0   0   1  14   0   0
+         5   0   0   0   0   0  14   0
+
+Ma trận nhầm lẫn YOLO pose + luật (cột '-' = không thấy tay):
+that\doan   0   1   2   3   4   5   -
+         0  15   1   0   0   0   0   0
+         1   7   6   3   0   0   0   0
+         2   0   9   4   1   0   0   0
+         3   0   0   0   0  15   0   0
+         4   1   0   0   0  13   1   0
+         5   0   0   0   0  14   0   0
+
+Ma trận nhầm lẫn MediaPipe:
+that\doan   0   1   2   3   4   5   -
+         0  14   2   0   0   0   0   0
+         1   0  13   2   0   0   0   1
+         2   0   0  10   4   0   0   0
+         3   0   0   0  11   4   0   0
+         4   0   0   0   0   8   4   3
+         5   0   0   0   0   0  13   1
+
+Ảnh sai của phương án app (cls, 14 ảnh; khung tay vẽ từ YOLO pose):
+  s4_n2_l_00.jpg: that 2, doan 3
+  s4_n2_l_07.jpg: that 2, doan 3
+  s4_n2_r_00.jpg: that 2, doan 1
+  s4_n2_r_01.jpg: that 2, doan 3
+  s4_n2_r_02.jpg: that 2, doan 1
+  s4_n3_l_04.jpg: that 3, doan 4
+  s4_n3_l_05.jpg: that 3, doan 4
+  s4_n3_l_06.jpg: that 3, doan 4
+  s4_n3_l_07.jpg: that 3, doan 4
+  s4_n3_r_01.jpg: that 3, doan 4
+  s4_n3_r_05.jpg: that 3, doan 4
+  s4_n3_r_06.jpg: that 3, doan 4
+  s4_n3_r_07.jpg: that 3, doan 4
+  s4_n4_l_00.jpg: that 4, doan 3
+
+# Đo thêm trên TẤT CẢ 96 frame của bối cảnh test (gồm ảnh bị bỏ khi rà nhãn), cấu hình giữ nguyên
+Test đầy đủ: Accuracy đếm ngón: cls = 0.833; pose + luật = 0.406; MediaPipe + luật = 0.729 (MediaPipe không thấy tay 10 ảnh)

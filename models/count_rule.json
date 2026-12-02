@@ -1,0 +1,6 @@
+{
+  "t_finger": 1.06,
+  "t_thumb": 0.92,
+  "fit_on": "train, 239 ảnh có đủ 21 điểm",
+  "train_acc": 0.908
+}

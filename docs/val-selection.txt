@@ -1,0 +1,15 @@
+# Chọn cấu hình trên VAL (count accuracy)
+yolo conf=0.05  acc=0.530  khong thay tay=3
+yolo conf=0.1   acc=0.506  khong thay tay=5
+yolo conf=0.2   acc=0.482  khong thay tay=7
+yolo conf=0.3   acc=0.482  khong thay tay=8
+yolo conf=0.4   acc=0.422  khong thay tay=14
+yolo conf=0.5   acc=0.398  khong thay tay=20
+yolo conf=0.6   acc=0.325  khong thay tay=32
+yolo conf=0.7   acc=0.193  khong thay tay=54
+mediapipe min_detection_confidence=0.1   acc=0.819  khong thay tay=7
+mediapipe min_detection_confidence=0.3   acc=0.759  khong thay tay=15
+mediapipe min_detection_confidence=0.5   acc=0.735  khong thay tay=16
+mediapipe min_detection_confidence=0.7   acc=0.639  khong thay tay=26
+yolo classification (count_cls.pt)  acc=0.795
+CHỐT: phương án đếm của app = cls; yolo pose conf=0.05 (val acc 0.530); cls val acc 0.795; baseline mediapipe min_detection_confidence=0.1 (val acc 0.819)

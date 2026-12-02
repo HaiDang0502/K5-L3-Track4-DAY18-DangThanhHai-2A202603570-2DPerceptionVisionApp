@@ -1,0 +1,6 @@
+# Python 3.10. PyTorch bản CPU là đủ (ultralytics tự cài torch nếu máy chưa có).
+ultralytics==8.4.225
+mediapipe==0.10.14      # chỉ dùng để tạo nhãn nháp và làm baseline zero-shot
+opencv-python
+numpy
+pillow
